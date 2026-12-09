@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "maildigest"
+version = "0.1.0"
+description = "Turn exported Outlook mail into a short digest and action list."
+requires-python = ">=3.9"
+license = {text = "The No-Selling Licence v1.0"}
+authors = [{name = "Quanti"}]
+
+[project.scripts]
+maildigest = "maildigest:main"
+
+[tool.setuptools]
+py-modules = ["maildigest"]
